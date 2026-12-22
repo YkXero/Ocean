@@ -1,0 +1,21 @@
+# Place files
+*.rbxl
+*.rbxlx
+*.lock
+
+# Generated (rojo sourcemap, selene)
+sourcemap.json
+roblox.yml
+
+# Blender models and generated textures
+art/
+
+# Local tests and texture scripts
+tests/
+tools/
+
+# Editors and tooling
+.vscode/
+.cursor/
+.claude/
+CLAUDE.md
